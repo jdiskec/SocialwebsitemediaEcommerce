@@ -1,0 +1,42 @@
+.social-media-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 4rem auto;
+  padding: 0 1rem;
+  text-align: center;
+}
+
+.social-title {
+  font-size: 2.5rem;
+  color: #f1f1f1;
+  margin-bottom: 0.5rem;
+  text-shadow: 0 2px 4px rgb(255, 255, 255);
+}
+
+.social-subtitle {
+  font-size: 1.2rem;
+  color: #ffffff;
+  margin-bottom: 2rem;
+}
+
+.social-placeholder {
+  background-color: rgba(255, 255, 255, 0.863);
+  border: 2px dashed #ccc;
+  border-radius: 10px;
+  padding: 4rem 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.placeholder-content {
+  background-color: rgb(128, 128, 128);
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(248, 246, 246, 0.815);
+}
+
+/* Estilos específicos para asegurar que los widgets se adapten bien si es necesario */
+.elfsight-app {
+  width: 100%;
+}

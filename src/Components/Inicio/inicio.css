@@ -1,0 +1,59 @@
+.inicio-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+   border-radius: 40px 20px 40px 20px;
+}
+
+.hero-section {
+  width: 80%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  /* Fondo semitransparente para legibilidad sobre el background global */
+  background: linear-gradient(130deg, hsl(249, 53%, 70%), #1c49ff, #2d34fd, #bba4e6);
+  padding: 2rem;
+  text-align: center;
+  margin: 2rem auto; /* Centrado horizontal explícito */
+  box-shadow: 0 2px 4px rgba(255, 255, 255, 0.1);
+ border-radius: 40px 40px 40px 40px;
+ animation: gradientAnimation 15s ease infinite;
+}
+/* Animación opcional para que el fondo se mueva suavemente */
+@keyframes gradientAnimation {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+
+.hero-section h1 {
+  font-size: 3rem;
+  color: #fffdfd;
+  margin-bottom: 1rem;
+}
+
+.hero-section p {
+  font-size: 1.5rem;
+  color: #ffffff;
+}
+.poppins-semibold {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}

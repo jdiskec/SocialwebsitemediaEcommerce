@@ -1,0 +1,79 @@
+.icono-flotante-container {
+  position: fixed;
+  bottom: 100px; /* Ajusta esta altura para que esté arriba del botón de WhatsApp */
+  right: 30px;
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: float 3s ease-in-out infinite;
+}
+
+.icono-flotante-letrero {
+  background: linear-gradient(45deg, #ffc107, #ff9800);
+  color: #fff;
+  padding: 8px 15px;
+  border-radius: 15px;
+  margin-bottom: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  font-weight: bold;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.icono-flotante-imagen {
+  width: 220px; /* Aumentado para que el logo se vea más grande */
+  height: auto;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.icono-flotante-imagen:hover {
+  transform: scale(1.1);
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+/* Media queries para hacerlo responsive */
+@media (max-width: 768px) {
+  .icono-flotante-container {
+    bottom: 90px;
+    right: 20px;
+  }
+
+  .icono-flotante-imagen {
+    width: 160px;
+  }
+
+  .icono-flotante-letrero {
+    font-size: 12px;
+    padding: 6px 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .icono-flotante-container {
+    bottom: 80px;
+    right: 15px;
+  }
+
+  .icono-flotante-imagen {
+    width: 130px;
+  }
+
+  .icono-flotante-letrero {
+    font-size: 11px;
+    padding: 5px 10px;
+  }
+}

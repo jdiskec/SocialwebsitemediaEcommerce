@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,300;0,400;0,600;0,800;1,400;1,800&display=swap');
+
+.nosotros-container {
+  padding: 4rem 2rem;
+  background: linear-gradient(135deg, #1a1a1a 0%, #2c3e50 100%);
+  color: #fff;
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Kanit', sans-serif;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Elemento decorativo de fondo */
+.nosotros-container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: 
+    linear-gradient(45deg, rgb(16, 16, 17) 25%, transparent 25%), 
+    linear-gradient(-45deg, rgb(56, 56, 56) 25%, transparent 25%), 
+    linear-gradient(45deg, transparent 75%, rgba(255, 255, 255, 0) 75%), 
+    linear-gradient(-45deg, transparent 75%, rgba(255, 255, 255, 0.03) 75%);
+  background-size: 20px 20px;
+  background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
+  pointer-events: none;
+}
+
+.nosotros-content {
+  max-width: 800px;
+  width: 100%;
+  text-align: center;
+  z-index: 1;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 3rem;
+  border-radius: 15px;
+  backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.nosotros-title {
+  font-size: 4rem;
+  font-weight: 800;
+  font-style: italic;
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  background: linear-gradient(90deg, #fff, #ff3b3b);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.nosotros-text {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  font-weight: 300;
+  margin-bottom: 3rem;
+  color: #e0e0e0;
+}
+
+.highlight {
+  color: #ff3b3b;
+  font-weight: 600;
+  font-size: 1.3rem;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.social-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.social-btn svg {
+  width: 24px;
+  height: 24px;
+}
+
+/* Estilos específicos para cada red social */
+.social-btn.facebook {
+  background-color: transparent;
+  border-color: #1877F2;
+  color: #1877F2;
+}
+
+.social-btn.facebook:hover {
+  background-color: #1877F2;
+  color: white;
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(24, 119, 242, 0.4);
+}
+
+.social-btn.instagram {
+  background-color: transparent;
+  border-color: #E1306C;
+  color: #E1306C;
+}
+
+.social-btn.instagram:hover {
+  background: linear-gradient(45deg, #405de6, #5851db, #833ab4, #c13584, #e1306c, #fd1d1d);
+  color: white;
+  border-color: transparent;
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(225, 48, 108, 0.4);
+}
+
+.social-btn.tiktok {
+  background-color: transparent;
+  border-color: #00f2ea;
+  color: #fff;
+  border-image: linear-gradient(45deg, #00f2ea, #ff0050) 1;
+  /* border-image doesn't work well with border-radius, so we simulate it or just use solid for simplicity with fallback */
+  border: 2px solid #fff; /* fallback */
+  position: relative;
+  z-index: 1;
+}
+
+/* Truco para borde gradiente con border-radius en tiktok */
+.social-btn.tiktok {
+  border: none;
+  background: #000;
+  position: relative;
+}
+
+.social-btn.tiktok::before {
+  content: '';
+  position: absolute;
+  top: -2px; left: -2px; right: -2px; bottom: -2px;
+  background: linear-gradient(45deg, #00f2ea, #ff0050);
+  z-index: -1;
+  border-radius: 30px;
+}
+
+.social-btn.tiktok:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(255, 0, 80, 0.4);
+  background: linear-gradient(45deg, #00f2ea, #ff0050);
+}
+
+@media (max-width: 768px) {
+  .nosotros-title {
+    font-size: 2.5rem;
+  }
+  
+  .social-links {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .social-btn {
+    justify-content: center;
+  }
+}
